@@ -1,0 +1,5 @@
+/sdcheck
+/sdcheck.exe
+/dist/
+*.test
+*.out
